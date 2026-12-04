@@ -8,5 +8,5 @@
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=martinemeng&size_weight=0.5&count_weight=0.5)
 
-[![Advent of Code](https://github-stats-extended.vercel.app/api/pin/?username=martinemeng&repo=type-trident)](https://github.com/martinemeng/Advent-of-code)
+[![Advent of Code](https://github-stats-extended.vercel.app/api/pin/?username=martinemeng&repo=Advent-of-code)](https://github.com/martinemeng/Advent-of-code)
 
