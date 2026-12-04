@@ -1,6 +1,7 @@
 
 ## ⚡ Stats
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=martinemeng&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+
+[![Martine's GitHub stats](https://github-stats-extended.vercel.app/api?username=martinemeng)](https://github.com/stats-organization/github-stats-extended)
 
 
 ### 📁 Some repos
